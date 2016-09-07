@@ -2,14 +2,30 @@
 
 All of these status responses are returned in JSON format.
 
+### Success
+
 ```
 {
-    "errors" : [
-        {
-            "code": 2,
-            "message": "Data validation failed. Property index should be of type number"
-        }
-    ]
+    "data": {
+        "id": "xyz",
+        "name": "beer"
+    }
+}
+```
+
+### Error
+
+```
+{
+    "error": {
+        "code": 400,
+        "message": "Validation failed",
+        "errors" : [
+            {
+                "message": "'index' should be of type number"
+            }
+        ]
+    }
 }
 ```
 
