@@ -2,7 +2,8 @@
 
 All of these status responses are returned in JSON format.
 
-### Success
+## Success
+
 
 ```
 {
@@ -13,7 +14,11 @@ All of these status responses are returned in JSON format.
 }
 ```
 
-### Error
+## Error
+
+###400: Bad Request
+
+####Data validation failed
 
 ```
 {
@@ -28,9 +33,3 @@ All of these status responses are returned in JSON format.
     }
 }
 ```
-
-
-| Code | HTTP Status | Message |
-| --- | --- | --- |
-| 1 | 200 | success |
-| 2 | 400 | Data validation failed |
